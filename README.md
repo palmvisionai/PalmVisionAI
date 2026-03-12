@@ -1,6 +1,6 @@
 # 🌴 PalmVision AI
 
-**The Ultimate AI Content Creation Platform — 50+ Models, One Dashboard.**
+**The Ultimate AI Content Creation Platform, 50+ Models, One Dashboard.**
 
 [palmvision.ai](https://palmvision.ai)
 
@@ -8,7 +8,7 @@
 
 ## What is PalmVision AI?
 
-PalmVision AI is an all-in-one AI-powered platform that brings together **50+ state-of-the-art AI models** into a single, beautifully designed dashboard. Create stunning images, videos, audio, and more — without juggling multiple subscriptions or tools.
+PalmVision AI is an all-in-one AI-powered platform that brings together **50+ state-of-the-art AI models** into a single, beautifully designed dashboard. Create stunning images, videos, audio, and more, without juggling multiple subscriptions or tools.
 
 ## ✨ Features
 
@@ -41,18 +41,6 @@ PalmVision AI is an all-in-one AI-powered platform that brings together **50+ st
 - **Multi-User Workspaces** — Collaborate with team members in shared organizations
 - **Role-Based Access** — Owner, admin, and member roles with granular permissions
 - **Shared Credit Pools** — Manage credits across your team
-
-## 🛠️ Tech Stack
-
-| Layer | Technology |
-|-------|-----------|
-| Frontend | Next.js 15, React 19, TypeScript, Tailwind CSS |
-| Backend | Cloudflare Pages Functions |
-| Database | Supabase (PostgreSQL) |
-| AI Providers | FAL.ai, ElevenLabs, RunPod, WaveSpeed |
-| Payments | Stripe |
-| Storage | Cloudflare R2 |
-| Hosting | Cloudflare Pages |
 
 ## 🚀 Getting Started
 
