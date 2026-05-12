@@ -1,66 +1,127 @@
-# 🌴 PalmVision AI
+# PalmVision AI
 
-**The Ultimate AI Content Creation Platform, 50+ Models, One Dashboard.**
+## **AI Video Generator, AI Image Generator, Voiceovers and Lip Sync in One Platform**
 
-[palmvision.ai](https://palmvision.ai)
+**PalmVision AI** is an all-in-one AI content creation platform for fast, high-quality production across video, image, and voice.
 
----
+Create social-ready assets in seconds with **50+ leading AI models**, including **FLUX.2 Pro**, **Kling 3.0**, **Veo 3.1**, **Sora 2 Pro**, **Seedream**, and **ElevenLabs**.
 
-## What is PalmVision AI?
+**Website:** https://palmvision.ai  
+**Pricing:** https://palmvision.ai/pricing  
+**Changelogs:** https://palmvision.ai/changelogs  
+**Guides:** https://palmvision.ai/guides
 
-PalmVision AI is an all-in-one AI-powered platform that brings together **50+ state-of-the-art AI models** into a single, beautifully designed dashboard. Create stunning images, videos, audio, and more, without juggling multiple subscriptions or tools.
+## **Table of Contents**
 
-## ✨ Features
+- [What is PalmVision AI](#what-is-palmvision-ai)
+- [Key Features](#key-features)
+- [Model Coverage](#model-coverage)
+- [Use Cases](#use-cases)
+- [Why Teams Choose PalmVision](#why-teams-choose-palmvision)
+- [How It Works](#how-it-works)
+- [FAQ](#faq)
+- [SEO Keywords](#seo-keywords)
+- [Official Links](#official-links)
 
-### 🖼️ AI Image Generation
-- **Text-to-Image** — Generate photorealistic images, digital art, anime, and NSFW AI art with models like FLUX, Stable Diffusion, and more
-- **AI Influencer Creation** — Train custom LoRA models to create consistent AI-generated characters and virtual influencers
-- **Image Editing** — Inpainting, outpainting, background removal, object removal
-- **AI Upscaler** — Enhance and upscale images up to 4x resolution
-- **Face Swap** — Swap faces in photos with AI precision
-- **Virtual Try-On** — AI-powered clothing try-on for fashion and e-commerce
-- **Photo Restoration** — Restore and enhance old or damaged photos
+## **What is PalmVision AI**
 
-### 🎬 AI Video Generation
-- **Text-to-Video & Image-to-Video** — Generate cinematic AI videos from text prompts or still images
-- **Video-to-Video** — Transform and restyle existing videos with AI
-- **Motion Control** — Fine-grained control over movement and camera angles
-- **Subject Swap** — Replace subjects in videos seamlessly
+PalmVision helps creators, marketers, agencies, and teams generate production-ready content faster:
 
-### 🎙️ AI Audio & Voice
-- **Text-to-Speech (TTS)** — Natural-sounding AI voices powered by ElevenLabs
-- **AI Lip Sync** — Sync any audio to a face video with perfect lip movement
-- **Voice-to-Video** — Create talking head videos from audio input
+- **AI videos** from text prompts
+- **AI images** for ads, social posts, and brand visuals
+- **AI voiceovers**, **voice cloning**, and **lip sync**
+- **AI influencer workflows** for scalable content production
 
-### 🔞 NSFW AI Generation
-- **Unrestricted AI Art** — Generate NSFW and adult AI content with age-verified, consent-based access
-- **Multiple NSFW Models** — Access specialized uncensored AI models for mature content creation
-- **Privacy-First** — All generations are private and encrypted
+If you are looking for the **best AI video generator** or an **all-in-one AI content platform**, PalmVision is built for that exact workflow.
 
-### 🏢 Team & Organization
-- **Multi-User Workspaces** — Collaborate with team members in shared organizations
-- **Role-Based Access** — Owner, admin, and member roles with granular permissions
-- **Shared Credit Pools** — Manage credits across your team
+## **Key Features**
 
-## 🚀 Getting Started
+- **50+ AI models** in one dashboard
+- **Text-to-video**, **image-to-video**, and **video-to-video** workflows
+- Advanced **AI image generation and editing**
+- **Voice cloning**, **text-to-speech**, and **lip sync tools**
+- Fast iteration with centralized generation history
+- Team-ready workflow for creative production
+- **Free to start** (no credit card required)
 
-Visit [palmvision.ai](https://palmvision.ai) to create a free account and start generating with **15 free credits** — no credit card required.
+## **Model Coverage**
 
-## 📦 Pricing
+| Category | Models |
+|---|---|
+| **Video** | Kling, Veo, Sora, Wan, and more |
+| **Image** | FLUX, Seedream, GPT Image, and more |
+| **Voice** | ElevenLabs and related voice tooling |
+| **Utility** | Upscale, background removal, restoration, editing |
 
-- **Free** — 15 credits to try everything
-- **Starter** — For casual creators
-- **Pro** — For power users and professionals
-- **Enterprise** — Unlimited generations for teams
+## **Use Cases**
 
-See [palmvision.ai/pricing](https://palmvision.ai/pricing) for details.
+- Short-form social video production
+- AI ad creatives for performance marketing
+- Product visuals and motion assets
+- AI UGC and virtual influencer pipelines
+- Voice localization and multilingual content
+- Rapid creative testing across model families
 
-## 🔗 Links
+## **Why Teams Choose PalmVision**
 
-- 🌐 **Website**: [palmvision.ai](https://palmvision.ai)
-- 📖 **API Docs**: [palmvision.ai/api-docs](https://palmvision.ai/api-docs)
-- 📰 **Blog**: [palmvision.ai/blog](https://palmvision.ai/blog)
+- **One account** instead of many disconnected tools
+- Faster experimentation across multiple model providers
+- Clear, credit-based usage workflow
+- Better handoff between ideation, generation, and editing
 
-## 📄 License
+## **How It Works**
 
-© 2025-2026 PalmVision AI. All rights reserved.
+1. Choose a tool and model
+2. Enter a prompt or upload your asset
+3. Generate, iterate, and export
+
+## **Repository Note**
+
+This public repository is intentionally **README-only** for brand and SEO visibility.
+
+The full product experience lives on the main platform:
+
+- https://palmvision.ai
+
+## **FAQ**
+
+### **Is PalmVision an AI video generator?**
+
+Yes. PalmVision includes text-to-video, image-to-video, and advanced video workflows.
+
+### **Can I generate AI images too?**
+
+Yes. PalmVision supports AI image generation, editing, enhancement, and related tools.
+
+### **Does PalmVision support AI voice and lip sync?**
+
+Yes. You can create voiceovers, clone voices, and generate lip-synced content.
+
+### **Is PalmVision free to try?**
+
+Yes. You can start free. See current plans on the pricing page.
+
+## **SEO Keywords**
+
+- AI video generator
+- AI image generator
+- AI voice generator
+- Voice cloning
+- Lip sync AI
+- AI content creation platform
+- Best AI tools for creators
+- FLUX.2 Pro
+- Kling 3.0
+- Veo 3.1
+- Sora 2 Pro
+- ElevenLabs
+
+## **Official Links**
+
+- **Main site:** https://palmvision.ai
+- **Pricing:** https://palmvision.ai/pricing
+- **Docs:** https://palmvision.ai/docs
+- **Guides:** https://palmvision.ai/guides
+- **Changelogs:** https://palmvision.ai/changelogs
+- **X (Twitter):** https://x.com/palmvision
+- **GitHub handle:** palmvisionai
